@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Portfólio Pixel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="card">
+
+    <!-- Topo fixo do card (Avatar + Nome + Cargo) -->
+    <header class="perfil">
+      <div class="avatar">
+        <img src="" alt="Foto de perfil" hidden>
+        <span>👾</span>
+      </div>
+      <h1>Seu Nome</h1>
+      <p class="cargo">Desenvolvedor Front-End 💻</p>
+    </header>
+
+    <!-- Barra de abas com ícones -->
+    <nav class="abas" aria-label="Seções do portfólio">
+      <button type="button" class="aba ativa" data-aba="sobre" title="Sobre">📋</button>
+      <button type="button" class="aba" data-aba="redes" title="Minhas redes">❤️</button>
+      <button type="button" class="aba" data-aba="projetos" title="Projetos">📁</button>
+    </nav>
+
+    <!-- Conteúdo que troca conforme a aba -->
+    <section class="conteudo">
+
+      <!-- ABA 1: SOBRE -->
+      <div id="sobre" class="painel ativa">
+        <h2>Sobre</h2>
+        <p>
+          Oi, me chamo Seu Nome.<br><br>
+          Estudando HTML, CSS e JavaScript. Apaixonado por tecnologia e em aprender novas habilidades.
+        </p>
+      </div>
+
+      <!-- ABA 2: MINHAS REDES -->
+      <div id="redes" class="painel">
+        <h2>Minhas redes</h2>
+        <div class="lista-botoes">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn-pixel cinza">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn-pixel azul">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-pixel verde">Meu currículo</a>
+        </div>
+      </div>
+
+      <!-- ABA 3: PROJETOS -->
+      <div id="projetos" class="painel">
+        <h2>Projetos</h2>
+        <p class="subtitulo">Alguns projetos que desenvolvi em aula:</p>
+        <div class="lista-botoes scroll">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-pixel rosa">Loja de NFTs</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-pixel verde">Calendário da Copa</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-pixel escuro">Dark Mode</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-pixel vermelho">Trailer Mario</a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-pixel azul">React Page</a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
